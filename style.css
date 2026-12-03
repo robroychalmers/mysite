@@ -1,2 +1,2 @@
 { margin: 0; display: flex; min-height: 100vh; } .side-menu { position: fixed; right: 0; top: 0; width: 200px; height: 100%; } .hero-container { margin: 0 auto; max-width: 1200px; padding: 50px; display: flex; justify-content: center; align-items: center; }
-h1 {font-family: Verdana,sans-serif;}
+h1 { font-family: Verdana,sans-serif; }

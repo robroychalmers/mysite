@@ -229,9 +229,7 @@ a:hover {
 
 .gallery-item .artwork {
   width: 100%;
-  aspect-ratio: 4 / 3;
   background: var(--color-placeholder);
-  overflow: hidden;
 }
 
 .gallery-item .artwork img {

@@ -213,6 +213,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: var(--gap);
+  padding: 0 var(--page-padding); 
 }
 
 .gallery-grid.three-col .gallery-item {

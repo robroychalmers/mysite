@@ -209,6 +209,15 @@ a:hover {
 }
 
 /* ---- Gallery Grid ---- */
+.gallery-grid.three-col {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+
+.gallery-grid.three-col .gallery-item {
+  flex: 0 0 calc(33.33% - var(--gap) *2/ 3);
+
 .gallery {
   padding: 0 var(--page-padding) 8vw;
   max-width: var(--max-width);

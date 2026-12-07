@@ -275,7 +275,7 @@ a:hover {
   font-weight: 500;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--color-bg);
+  color: var(--color-heading);
   background: transparent;
   text-decoration: none; 
   cursor: pointer;

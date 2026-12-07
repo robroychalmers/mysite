@@ -269,16 +269,15 @@ a:hover {
 }
 
 .gallery-item .buy-btn {
-  display: inline-block;
+  display: inline;
   margin-top: 0.75rem;
-  padding: 0.6rem 1.8rem;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--color-bg);
-  background: var(--color-heading);
-  border: none;
+  background: transparent;
+  text-decoration: none; 
   cursor: pointer;
   transition: opacity 0.2s ease;
 }

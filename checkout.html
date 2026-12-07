@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Complete Your Purchase</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+        .payment-box { background: #f4f4f4; padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: 0.5rem; }
+        input[type="text"], input[type="email"], textarea { width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: #000; color: #fff; padding: 0.75rem 1.5rem; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+    </style>
+</head>
+<body>
 
+    <h1>Complete Your Purchase</h1>
+    <p>Please follow the steps below to finalize your order.</p>
+
+    <div class="payment-box">
+        <h2>1. Submit Payment</h2>
+        <p>Send the total amount (including shipping) via one of the methods below:</p>
+        <ul>
+            <li><strong>Venmo:</strong> @YourHandle</li>
+            <li><strong>Zelle:</strong> Your Name / Email</li>
+        </ul>
+        <p><em>Note: Please include the title of the piece in the payment memo.</em></p>
+    </div>
+
+    <h2>2. Provide Shipping Information</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="address">Shipping Address</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+        </div>
+        <button type="submit">Submit Order</button>
+    </form>
+
+</body>
+</html>

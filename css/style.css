@@ -250,6 +250,13 @@ a:hover {
   font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0.08em;
+}
+
+.page-header h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
   color: var(--color-heading);
   margin-bottom: 0.25rem;
 }

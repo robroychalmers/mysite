@@ -306,7 +306,6 @@ a:hover {
 /* ---- Contact Page ---- */
 .contact {
   padding: 2vw var(--page-padding) 8vw;
-  max-width: 80ch;
   margin: 0 auto;
 }
 

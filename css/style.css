@@ -484,10 +484,10 @@ a:hover {
     aspect-ratio: 16 / 10;
   }
 }
-.parent-container(
-   display:grid;
-   )
+.parent-container (
+   display: grid;
+}
 
-.large-item(
+.large-item (
    grid-column: 1/ -1;
-   )
+}

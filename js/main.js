@@ -6,6 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initLightbox();
+  initSizeNavigation();
 });
 
 /* ---- Mobile Menu ---- */
@@ -29,6 +30,64 @@ function initMobileMenu() {
       toggle.setAttribute('aria-expanded', 'false');
       document.body.style.overflow = '';
     });
+  });
+}
+
+/* ---- Swarm size navigation ---- */
+function initSizeNavigation() {
+  const headings = [...document.querySelectorAll('.size-heading')];
+  if (!headings.length) return;
+
+  const pageHeader = document.querySelector('.page-header');
+  if (pageHeader && !pageHeader.id) pageHeader.id = 'top';
+
+  const destinations = headings.map(heading => ({
+    id: heading.id,
+    label: heading.id.charAt(0).toUpperCase() + heading.id.slice(1)
+  }));
+
+  const styles = document.createElement('style');
+  styles.textContent = `
+    .size-heading { font-size: 0.7rem !important; }
+    .size-section-nav {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: -1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    .size-section-nav a {
+      display: inline-block;
+      padding: 0.4rem 0.7rem;
+      border: 1px solid var(--color-divider);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .size-section-nav a:hover { opacity: 0.6; }
+    @media (max-width: 768px) {
+      .size-heading { font-size: 0.77rem !important; }
+    }
+  `;
+  document.head.appendChild(styles);
+
+  headings.forEach(heading => {
+    const sectionNav = document.createElement('nav');
+    sectionNav.className = 'size-section-nav';
+    sectionNav.setAttribute('aria-label', `Navigate from ${heading.id} containers`);
+
+    const links = [{ id: 'top', label: 'Back to top' },
+      ...destinations.filter(destination => destination.id !== heading.id)];
+
+    links.forEach(destination => {
+      const link = document.createElement('a');
+      link.href = `#${destination.id}`;
+      link.textContent = destination.label;
+      sectionNav.appendChild(link);
+    });
+
+    heading.after(sectionNav);
   });
 }
 

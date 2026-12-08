@@ -1,3 +1,0 @@
-{ margin: 0; display: flex; min-height: 100vh; } .side-menu { position: fixed; right: 0; top: 0; width: 200px; height: 100%; } .hero-container { margin: 0 auto; max-width: 1200px; padding: 50px; display: flex; justify-content: center; align-items: center; }
-h1 { font-family: Verdana,sans-serif; } .header-container { display: flex; align-items: baseline; justify-content: space-between; } ul { list-style: none; display: flex; gap: 20px; }
-a { font-family: Verdana,sans-serif; text-decoration: none; color:black; } a:hover { color:gray; }

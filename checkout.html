@@ -1,41 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Complete Your Purchase</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <title>Complete Your Purchase</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
- <div class="contact">
-    <h1>Complete Your Purchase</h1>
-    <p>Please follow the steps below to finalize your order.</p>
+    <div class="contact">
+        <h1>Complete Your Purchase</h1>
+        <p>Please follow the steps below to finalize your order.</p>
 
-    <div class="payment-box">
-        <h2>1. Submit Payment</h2>
-        <p>Send the total amount (including shipping) via one of the methods below:</p>
-        <ul>
-            <li><strong>Venmo:</strong> @RobRoy-Chalmers</li>
-            <li><strong>Zelle:</strong> robroychalmers@gmail.com</li>
-        </ul>
-        <p><em>Note: Please include the title of the piece in the payment memo.</em></p>
-    </div>
+        <div class="payment-box">
+            <h2>1. Submit Payment</h2>
+            <p>Send the total amount (including shipping) via one of the methods below:</p>
+            <ul>
+                <li><strong>Venmo:</strong> @RobRoy-Chalmers</li>
+                <li><strong>Zelle:</strong> robroychalmers@gmail.com</li>
+            </ul>
+            <p><em>Note: Please include the title of the piece in the payment memo.</em></p>
+        </div>
 
-    <h2>2. Provide Shipping Information</h2>
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <div class="form-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-            <label for="address">Shipping Address</label>
-            <textarea id="address" name="address" rows="4" required></textarea>
-        </div>
-        <button type="submit">Submit Order</button>
-    </form>
- </div>
+        <h2>2. Provide Shipping Information</h2>
+        <!-- Replace YOUR_FORM_ID with the form ID from your Formspree dashboard. -->
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="hidden" name="_subject" value="New purchase order">
+            <input type="hidden" name="_template" value="table">
+
+            <!-- Honeypot spam trap: leave this field hidden and blank. -->
+            <div hidden aria-hidden="true">
+                <label for="_gotcha">Leave this field blank</label>
+                <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label for="piece">Title of piece</label>
+                <input type="text" id="piece" name="piece" required>
+            </div>
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="_replyto" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Street Address</label>
+                <input type="text" id="address" name="address" autocomplete="address-line1" required>
+            </div>
+            <div class="form-group">
+                <label for="address2">Apartment, suite, etc. (optional)</label>
+                <input type="text" id="address2" name="address2" autocomplete="address-line2">
+            </div>
+            <div class="form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" autocomplete="address-level2" required>
+            </div>
+            <div class="form-group">
+                <label for="region">State / Province / Region</label>
+                <input type="text" id="region" name="region" autocomplete="address-level1" required>
+            </div>
+            <div class="form-group">
+                <label for="postal-code">ZIP / Postal Code</label>
+                <input type="text" id="postal-code" name="postal_code" autocomplete="postal-code" required>
+            </div>
+            <div class="form-group">
+                <label for="country">Country</label>
+                <input type="text" id="country" name="country" autocomplete="country-name" required>
+            </div>
+            <button type="submit">Submit Order</button>
+        </form>
+    </div>
 </body>
 </html>

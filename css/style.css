@@ -83,7 +83,7 @@ a:hover { opacity: 0.6; }
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 1.26rem;
+  gap: 1.1rem;
 }
 
 .site-nav a {
@@ -442,7 +442,7 @@ a:hover { opacity: 0.6; }
 
 /* Keep the desktop navigation on one line; switch to the menu before it
    runs out of horizontal space and wraps into the page heading. */
-@media (max-width: 1300px) {
+@media (max-width: 1100px) {
   .site-nav {
     display: none;
     position: fixed;

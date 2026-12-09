@@ -83,7 +83,7 @@ a:hover { opacity: 0.6; }
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 1.8rem;
+  gap: 1.26rem;
 }
 
 .site-nav a {

@@ -3,6 +3,12 @@
    Lightbox, mobile menu, interactions
    ======================================== */
 
+// Ensure the section navigation overrides are loaded after the main stylesheet.
+const sectionNavigationStyles = document.createElement('link');
+sectionNavigationStyles.rel = 'stylesheet';
+sectionNavigationStyles.href = 'css/section-navigation.css';
+document.head.appendChild(sectionNavigationStyles);
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initLightbox();

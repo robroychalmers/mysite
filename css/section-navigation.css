@@ -1,10 +1,5 @@
-/* Section navigation: keep jump links full-width when placed in a gallery grid. */
+/* Section navigation: keep jump links full-width and in source order inside gallery grids. */
 .gallery-grid > .size-jump-links {
   grid-column: 1 / -1;
-}
-
-/* The existing .page-header ordering places the statement before its jump links.
-   Section navs inside galleries use normal document order. */
-.gallery-grid > .size-jump-links {
-  order: initial;
+  order: 0;
 }

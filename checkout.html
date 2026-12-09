@@ -4,6 +4,31 @@
     <meta charset="UTF-8">
     <title>Complete Your Purchase</title>
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        .payment-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin: 1.25rem 0;
+        }
+
+        .payment-button {
+            display: inline-block;
+            padding: 0.75rem 1.25rem;
+            border: 1px solid #1a1a1a;
+            background: #1a1a1a;
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .payment-button:hover {
+            opacity: 0.75;
+            color: #fff;
+        }
+    </style>
 </head>
 <body>
     <div class="contact">
@@ -12,11 +37,12 @@
 
         <div class="payment-box">
             <h2>1. Submit Payment</h2>
-            <p>Send the total amount, including shipping - listed here via the links below. Please add $15 7 1/4 square Containers, $20 for 8 7/8 square Containers, and $25 for 15x12 Containers. For multiple Containers please email me. All Conatainers collected before 5 PM Eastern time on Tuesdays will ship Thursday of the same week.</p>
-            <ul>
-                <li><strong>Venmo:</strong> @RobRoy-Chalmers</li>
-                <li><strong>Zelle:</strong> robroychalmers@gmail.com</li>
-            </ul>
+            <p>Send the total amount, including shipping - listed here via the links below. Please add $15 7 1/4 square Containers, $20 for 8 7/8 square Containers, and $25 for 15x12 Containers. For multiple Containers please email me. All Containers collected before 5 PM Eastern time on Tuesdays will ship Thursday of the same week.</p>
+            <div class="payment-links">
+                <a class="payment-button" href="https://venmo.com/u/RobRoy-Chalmers" target="_blank" rel="noopener noreferrer">Pay with Venmo</a>
+                <a class="payment-button" href="https://www.zellepay.com/" target="_blank" rel="noopener noreferrer">Learn about Zelle</a>
+            </div>
+            <p>For Zelle, send payment to <strong>robroychalmers@gmail.com</strong> through your bank's app or the Zelle app. Zelle does not offer a universal direct payment link.</p>
             <p><em>Note: Please include the title of the piece in the payment memo.</em></p>
         </div>
 

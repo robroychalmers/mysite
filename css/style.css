@@ -65,7 +65,7 @@ a:hover { opacity: 0.6; }
   background: var(--color-bg);
   padding: var(--header-padding) var(--page-padding);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
 }
 

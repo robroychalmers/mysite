@@ -40,56 +40,63 @@ function initMobileMenu() {
 
 /* ---- Lightbox ---- */
 function initLightbox() {
-  const lightbox = document.getElementById('lightbox');
-  if (!lightbox) return;
+  // Ensure the lightbox is available on every page, including pages that do not
+  // include the lightbox markup themselves.
+  let lightbox = document.getElementById('lightbox');
+  if (!lightbox) {
+    lightbox = document.createElement('div');
+    lightbox.id = 'lightbox';
+    lightbox.className = 'lightbox';
+    lightbox.innerHTML = '<button class="lightbox-close" aria-label="Close">✕</button><div class="lightbox-content"></div>';
+    document.body.appendChild(lightbox);
+  }
 
   const container = lightbox.querySelector('.lightbox-content');
   const closeBtn = lightbox.querySelector('.lightbox-close');
+  if (!container || !closeBtn) return;
 
-  // Open lightbox on gallery item click
-  document.querySelectorAll('.gallery-item[data-lightbox]').forEach(item => {
-    item.addEventListener('click', () => {
-      const configuredSrc = item.getAttribute('data-lightbox');
-      const thumbnail = item.querySelector('.artwork img');
-      // Older gallery markup uses "placeholder" for every item. In that case,
-      // use the actual thumbnail source so the clicked artwork still opens.
-      const imgSrc = configuredSrc && configuredSrc !== 'placeholder'
-        ? configuredSrc
-        : thumbnail?.getAttribute('src');
-      const imgAlt = item.getAttribute('data-alt') || thumbnail?.getAttribute('alt') || 'Artwork by RobRoy Chalmers';
+  // Delegate from the document so all gallery items work, including galleries
+  // without data-lightbox attributes and items added after page initialization.
+  document.addEventListener('click', (event) => {
+    const item = event.target.closest('.gallery-item');
+    if (!item || event.target.closest('a, button')) return;
 
-      container.innerHTML = '';
+    const thumbnail = item.querySelector('.artwork img');
+    const configuredSrc = item.getAttribute('data-lightbox');
+    const imgSrc = configuredSrc && configuredSrc !== 'placeholder'
+      ? configuredSrc
+      : thumbnail?.currentSrc || thumbnail?.getAttribute('src');
+    const imgAlt = item.getAttribute('data-alt') || thumbnail?.getAttribute('alt') || 'Artwork by RobRoy Chalmers';
 
-      if (imgSrc) {
-        const img = document.createElement('img');
-        img.src = imgSrc;
-        img.alt = imgAlt;
-        container.appendChild(img);
-      } else {
-        const placeholder = document.createElement('div');
-        placeholder.className = 'lightbox-placeholder';
-        placeholder.textContent = 'Artwork';
-        container.appendChild(placeholder);
-      }
+    container.innerHTML = '';
+    if (imgSrc) {
+      const img = document.createElement('img');
+      img.src = imgSrc;
+      img.alt = imgAlt;
+      container.appendChild(img);
+    } else {
+      const placeholder = document.createElement('div');
+      placeholder.className = 'lightbox-placeholder';
+      placeholder.textContent = 'Artwork';
+      container.appendChild(placeholder);
+    }
 
-      lightbox.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    });
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
   });
 
-  // Close lightbox
   function closeLightbox() {
     lightbox.classList.remove('active');
     document.body.style.overflow = '';
   }
 
   closeBtn.addEventListener('click', closeLightbox);
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) closeLightbox();
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) closeLightbox();
   });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && lightbox.classList.contains('active')) {
       closeLightbox();
     }
   });

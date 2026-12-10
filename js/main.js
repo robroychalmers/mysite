@@ -12,6 +12,7 @@ document.head.appendChild(sectionNavigationStyles);
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initLightbox();
+  addResumeExhibitions();
 });
 
 /* ---- Mobile Menu ---- */
@@ -87,4 +88,32 @@ function initLightbox() {
       closeLightbox();
     }
   });
+}
+
+/* ---- Resume Exhibitions ---- */
+function addResumeExhibitions() {
+  const exhibitions = document.getElementById('exhibitions-heading');
+  if (!exhibitions) return;
+
+  const nationalHeading = [...exhibitions.parentElement.querySelectorAll('h3')]
+    .find(heading => heading.textContent.trim() === 'National and International Presence');
+  if (!nationalHeading) return;
+
+  const heading = document.createElement('h3');
+  heading.textContent = '2012–2015';
+
+  const list = document.createElement('ul');
+  list.className = 'resume-list';
+  [
+    '2012 — Solo exhibition at The Twilight Gallery, West Seattle; group exhibition at The Shooting Gallery, West Seattle; and solo exhibition at Arts West Theater, West Seattle.',
+    '2013 — Solo exhibition at The Shooting Gallery, West Seattle.',
+    '2014 — Solo exhibition at The Twilight Gallery, West Seattle.',
+    '2015 — Public installation of The Sporozoan Swarm for the Community Vitalization of Downtown Auburn, Washington.'
+  ].forEach(text => {
+    const item = document.createElement('li');
+    item.textContent = text;
+    list.appendChild(item);
+  });
+
+  nationalHeading.before(heading, list);
 }

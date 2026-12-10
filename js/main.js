@@ -49,12 +49,18 @@ function initLightbox() {
   // Open lightbox on gallery item click
   document.querySelectorAll('.gallery-item[data-lightbox]').forEach(item => {
     item.addEventListener('click', () => {
-      const imgSrc = item.getAttribute('data-lightbox');
-      const imgAlt = item.getAttribute('data-alt') || 'Artwork by RobRoy Chalmers';
+      const configuredSrc = item.getAttribute('data-lightbox');
+      const thumbnail = item.querySelector('.artwork img');
+      // Older gallery markup uses "placeholder" for every item. In that case,
+      // use the actual thumbnail source so the clicked artwork still opens.
+      const imgSrc = configuredSrc && configuredSrc !== 'placeholder'
+        ? configuredSrc
+        : thumbnail?.getAttribute('src');
+      const imgAlt = item.getAttribute('data-alt') || thumbnail?.getAttribute('alt') || 'Artwork by RobRoy Chalmers';
 
       container.innerHTML = '';
 
-      if (imgSrc && imgSrc !== 'placeholder') {
+      if (imgSrc) {
         const img = document.createElement('img');
         img.src = imgSrc;
         img.alt = imgAlt;

@@ -1,5 +1,4 @@
-/* Match the site's contact-email button styling and override the global
-   .contact a link treatment for these payment actions. */
+/* Payment actions share the same visual treatment as the site's contact button. */
 .payment-links {
   display: flex;
   flex-wrap: wrap;
@@ -7,13 +6,19 @@
   margin: 1.25rem 0;
 }
 
-.contact .payment-links .payment-button {
-  display: inline-block;
+.contact .payment-links .payment-button,
+.contact form button[type="submit"] {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.05rem;
   margin-top: 0;
   padding: 0.7rem 2rem;
-  padding-bottom: 0.7rem;
   border: 0;
-  border-bottom: 0;
+  border-radius: 0;
   font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 500;
@@ -27,39 +32,20 @@
   transition: opacity 0.2s ease;
 }
 
-.contact .payment-links .payment-button:hover,
-.contact .payment-links .payment-button:focus-visible {
-  opacity: 0.7;
-  color: var(--color-bg);
-}
-
-.contact .payment-links .payment-button:focus-visible {
-  outline: 2px solid var(--color-heading);
-  outline-offset: 3px;
-}
-
 .contact form button[type="submit"] {
-  display: inline-block;
   margin-top: 1.5rem;
-  padding: 0.7rem 2rem;
-  border: 0;
-  font-family: var(--font-body);
-  font-size: 0.75rem;
-  font-weight: 500;
-  line-height: 1.65;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--color-bg);
-  background: var(--color-heading);
   cursor: pointer;
-  transition: opacity 0.2s ease;
 }
 
+.contact .payment-links .payment-button:hover,
+.contact .payment-links .payment-button:focus-visible,
 .contact form button[type="submit"]:hover,
 .contact form button[type="submit"]:focus-visible {
   opacity: 0.7;
+  color: var(--color-bg);
 }
 
+.contact .payment-links .payment-button:focus-visible,
 .contact form button[type="submit"]:focus-visible {
   outline: 2px solid var(--color-heading);
   outline-offset: 3px;

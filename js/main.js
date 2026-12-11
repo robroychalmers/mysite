@@ -50,8 +50,13 @@ function initLightbox() {
   // Open lightbox on gallery item click
   document.querySelectorAll('.gallery-item[data-lightbox]').forEach(item => {
     item.addEventListener('click', () => {
-      const imgSrc = item.getAttribute('data-lightbox');
-      const imgAlt = item.getAttribute('data-alt') || 'Artwork by RobRoy Chalmers';
+      const thumbnail = item.querySelector('.artwork img');
+      const configuredSrc = item.getAttribute('data-lightbox');
+      const imgSrc = configuredSrc && configuredSrc !== 'placeholder'
+        ? configuredSrc
+        : thumbnail?.getAttribute('src');
+      const title = item.querySelector('.info h3')?.textContent.trim();
+      const imgAlt = item.getAttribute('data-alt') || title || 'Artwork by RobRoy Chalmers';
 
       container.innerHTML = '';
 

@@ -346,6 +346,7 @@ a:hover { opacity: 0.6; }
 
 .page-header h1 { order: 1; }
 .artist-statement { order: 2; }
+.artist-statement + p { order: 2; }
 .size-jump-links { order: 3; }
 
 .size-jump-links {

@@ -329,7 +329,7 @@ a:hover { opacity: 0.6; }
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--color-heading);
-  margin-left: 0;
+  margin-left: 0.75rem;
   background: transparent;
   text-decoration: none;
   cursor: pointer;

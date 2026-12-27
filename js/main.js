@@ -25,14 +25,14 @@ function initRandomHeroImage() {
     { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at Fogue Opening' },
     { src: 'images/action/hands2.jpeg', alt: 'RobRoy Chalmers hands at work' },
     { src: 'images/action/sfafnyc_lesleyjesse.jpeg', alt: 'RobRoy, Lesley, and Jesse SF Art Fair' },
-    { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers detail from Mithun install' },
+    { src: 'images/action/swarmelement.JPG', alt: 'RobRoy Chalmers detail from Mithun install' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers discussing work at ArtsWest' },
     { src: 'images/action/shrinetreasure.jpeg', alt: 'Detail of piece of The Sporozoan Shrine' },
-    { src: 'images/action/sfafnyc_jesse.jpeg', alt: 'RobRoy Chalmers and Jesse Roberts at the SuperFine Artfair' },
+    { src: 'images/action/sfafnyc_jesse.jpg', alt: 'RobRoy Chalmers and Jesse Roberts at the SuperFine Artfair' },
     { src: 'images/action/sfaf_collectors.jpeg', alt: 'RobRoy Chalmers with collectors at the SF Artfair' },
     { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers printing a Sporozoan Cavities print with Sheila Coppala ' },
     { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with Sporebox' },
-    { src: 'images/action/sporebox.jpg', alt: 'Sporebox F train' }
+    { src: 'images/action/sporebox.jpeg', alt: 'Sporebox F train' }
   ];
 
   const selectedImage = heroImages[Math.floor(Math.random() * heroImages.length)];

@@ -25,10 +25,12 @@ function initRandomHeroImage() {
     { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at home' },
     { src: 'images/action/hands.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/printing1.jpg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/tapestry.jpeg', alt: 'RobRoy Chalmers with a tapestry' },
-    { src: 'images/action/withwork.jpeg', alt: 'RobRoy Chalmers with his work' }
+    { src: 'images/action/hands1.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with a tapestry' },
+    { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers with his work' }
   ];
 
   const selectedImage = heroImages[Math.floor(Math.random() * heroImages.length)];

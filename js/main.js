@@ -21,16 +21,16 @@ function initRandomHeroImage() {
   if (!image) return;
 
   const heroImages = [
-    { src: 'images/action/artfairnyc.jpg', alt: 'RobRoy Chalmers portrait' },
-    { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at home' },
-    { src: 'images/action/hands2.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
-    { src: 'images/action/sfafnyc_lesleyjesse.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/artfairnyc.jpg', alt: 'RobRoy Chalmers SuperFine Art fair NYC' },
+    { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at Fogue Opening' },
+    { src: 'images/action/hands2.jpeg', alt: 'RobRoy Chalmers hands at work' },
+    { src: 'images/action/sfafnyc_lesleyjesse.jpeg', alt: 'RobRoy, Lesley, and Jesse SF Art Fair' },
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers detail from Mithun install' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers discussing work at ArtsWest' },
-    { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/shrinetreasure.jpeg', alt: 'Detail of piece of The Sporozoan Shrine' },
     { src: 'images/action/sfafnyc_jesse.jpeg', alt: 'RobRoy Chalmers and Jesse Roberts at the SuperFine Artfair' },
     { src: 'images/action/sfaf_collectors.jpeg', alt: 'RobRoy Chalmers with collectors at the SF Artfair' },
-    { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers printing a Sporozoan Cavities print with Sheila Coppala ' },
     { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with Sporebox' },
     { src: 'images/action/sporebox.jpg', alt: 'Sporebox F train' }
   ];

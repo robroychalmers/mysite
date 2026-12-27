@@ -21,10 +21,10 @@ function initRandomHeroImage() {
   if (!image) return;
 
   const heroImages = [
-    { src: 'images/action/headshot1.jpg', alt: 'RobRoy Chalmers portrait' },
-    { src: 'images/action/inhome.jpeg', alt: 'RobRoy Chalmers at home' },
-    { src: 'images/action/inshow.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
-    { src: 'images/action/inshow1.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/artfairnyc.jpg', alt: 'RobRoy Chalmers portrait' },
+    { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at home' },
+    { src: 'images/action/hands.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/printing1.jpg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/tapestry.jpeg', alt: 'RobRoy Chalmers with a tapestry' },

@@ -27,12 +27,11 @@ function initRandomHeroImage() {
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/sfafnyc_jesse.jpeg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/sfaf_collectors.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/sfafnyc_jesse.jpeg', alt: 'RobRoy Chalmers and Jesse Roberts at the SuperFine Artfair' },
+    { src: 'images/action/sfaf_collectors.jpeg', alt: 'RobRoy Chalmers with collectors at the SF Artfair' },
     { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/hands1.jpeg', alt: 'RobRoy Chalmers at work printing' },
-    { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with a tapestry' },
-    { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers with his work' }
+    { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with Sporebox' },
+    { src: 'images/action/swarmelement.jpg', alt: 'Detail from Swarm Install at Mithun' }
   ];
 
   const selectedImage = heroImages[Math.floor(Math.random() * heroImages.length)];

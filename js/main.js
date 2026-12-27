@@ -24,6 +24,7 @@ function initRandomHeroImage() {
     { src: 'images/action/artfairnyc.jpg', alt: 'RobRoy Chalmers portrait' },
     { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at home' },
     { src: 'images/action/hands2.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/sfafnyc_lesleyjesse.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers detail from Mithun install' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers discussing work at ArtsWest' },
     { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },

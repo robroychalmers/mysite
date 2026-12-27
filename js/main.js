@@ -27,6 +27,8 @@ function initRandomHeroImage() {
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/sfafnyc_jesse.jpeg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/sfaf_collectors.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/hands1.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/sporebox1.jpeg', alt: 'RobRoy Chalmers with a tapestry' },

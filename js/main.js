@@ -23,7 +23,7 @@ function initRandomHeroImage() {
   const heroImages = [
     { src: 'images/action/artfairnyc.jpg', alt: 'RobRoy Chalmers portrait' },
     { src: 'images/action/fogueshow.jpg', alt: 'RobRoy Chalmers at home' },
-    { src: 'images/action/hands.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/hands2.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/swarmelement.jpg', alt: 'RobRoy Chalmers at an exhibition' },
     { src: 'images/action/artswest.jpeg', alt: 'RobRoy Chalmers at work printing' },
     { src: 'images/action/shrinetreasure.jpeg', alt: 'RobRoy Chalmers at work printing' },

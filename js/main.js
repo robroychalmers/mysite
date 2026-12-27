@@ -10,9 +10,31 @@ sectionNavigationStyles.href = 'css/section-navigation.css';
 document.head.appendChild(sectionNavigationStyles);
 
 document.addEventListener('DOMContentLoaded', () => {
+  initRandomHeroImage();
   initMobileMenu();
   initLightbox();
 });
+
+/* ---- Homepage Hero Image ---- */
+function initRandomHeroImage() {
+  const image = document.querySelector('[data-random-hero]');
+  if (!image) return;
+
+  const heroImages = [
+    { src: 'images/action/headshot1.jpg', alt: 'RobRoy Chalmers portrait' },
+    { src: 'images/action/inhome.jpeg', alt: 'RobRoy Chalmers at home' },
+    { src: 'images/action/inshow.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/inshow1.jpeg', alt: 'RobRoy Chalmers at an exhibition' },
+    { src: 'images/action/printing.jpg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/printing1.jpg', alt: 'RobRoy Chalmers at work printing' },
+    { src: 'images/action/tapestry.jpeg', alt: 'RobRoy Chalmers with a tapestry' },
+    { src: 'images/action/withwork.jpeg', alt: 'RobRoy Chalmers with his work' }
+  ];
+
+  const selectedImage = heroImages[Math.floor(Math.random() * heroImages.length)];
+  image.src = selectedImage.src;
+  image.alt = selectedImage.alt;
+}
 
 /* ---- Mobile Menu ---- */
 function initMobileMenu() {
